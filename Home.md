@@ -17,6 +17,11 @@ chapter 5 map making
 3. 에어비앤비
 <img width="785" alt="image" src="https://user-images.githubusercontent.com/112966041/198930044-b4345dba-e281-4a7d-9525-8884ada4c259.png">
 
+<img width="814" alt="image" src="https://user-images.githubusercontent.com/112966041/198930068-a5a61a22-c4d0-407c-acda-23a8e9ea1911.png">
+
+<img width="818" alt="image" src="https://user-images.githubusercontent.com/112966041/198930096-19e54547-3494-44cf-a5da-25d8166cf749.png">
+
+<img width="823" alt="image" src="https://user-images.githubusercontent.com/112966041/198930128-5a7efe36-0e3d-40ce-9c94-c57b323cf3eb.png">
 
 4. QSM
 
@@ -31,13 +36,6 @@ chapter 5 map making
 
 
 
-
-
-<img width="814" alt="image" src="https://user-images.githubusercontent.com/112966041/198930068-a5a61a22-c4d0-407c-acda-23a8e9ea1911.png">
-
-<img width="818" alt="image" src="https://user-images.githubusercontent.com/112966041/198930096-19e54547-3494-44cf-a5da-25d8166cf749.png">
-
-<img width="823" alt="image" src="https://user-images.githubusercontent.com/112966041/198930128-5a7efe36-0e3d-40ce-9c94-c57b323cf3eb.png">
 
 
 
