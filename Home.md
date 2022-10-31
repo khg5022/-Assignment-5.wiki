@@ -2,7 +2,8 @@ chapter 5 map making
 
 1. 데이터 로드하기
 
-<img width="596" alt="image" src="https://user-images.githubusercontent.com/112966041/198929793-e42ada77-9caa-4719-a0e7-61d98414a6f4.png">
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/112966041/198930884-c4ed7df8-e8bf-4c29-b8d5-8b967d24cf26.png">
+
 
 2. 데이터 재투영
 
